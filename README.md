@@ -126,3 +126,14 @@ Python 3.x Required libraries: pandas, numpy, scikit-learn, matplotlib, seaborn,
 - Training could be done on other machine learning models. This can help in improving the accuracy of predictions.
 
 - Feature engineering such as interaction terms and polynomial features could help improve the model's performance.
+
+## Interactive studio
+
+Install `requirements-ui.txt` and launch the project view from the repository root:
+
+```bash
+pip install -r requirements-ui.txt
+streamlit run dashboard.py
+```
+
+The original notebooks and analyses remain the source of record.
